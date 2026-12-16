@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nombre": "Machu Picchu 2 días / 1 noche",
+    "categoria": "Machu Picchu",
+    "duracion": "2 días",
+    "dificultad": "Moderada",
+    "precio": 780,
+    "descripcion": "Viaje panorámico en tren hacia Aguas Calientes, pernocte en hotel y visita guiada al amanecer en la ciudadela inca.",
+    "imagen": "img/gal-1-machupicchu.webp",
+    "alt": "Vista panorámica de la ciudadela de Machu Picchu entre montañas verdes al amanecer"
+  },
+  {
+    "id": 2,
+    "nombre": "Machu Picchu en el día (tren)",
+    "categoria": "Machu Picchu",
+    "duracion": "1 día",
+    "dificultad": "Baja",
+    "precio": 690,
+    "descripcion": "Excursión de día completo desde Cusco con traslado, tren Expedition, bus de subida y guiado profesional.",
+    "imagen": "img/gal-1-machupicchu.webp",
+    "alt": "Turistas observando las terrazas agrícolas de Machu Picchu"
+  },
+  {
+    "id": 3,
+    "nombre": "Camino corto con guía",
+    "categoria": "Machu Picchu",
+    "duracion": "2 días",
+    "dificultad": "Alta",
+    "precio": 850,
+    "descripcion": "Caminata por el tramo final del Camino Inca pasando por Wiñay Wayna hasta ingresar por la Puerta del Sol.",
+    "imagen": "img/gal-8-caminoinca.webp",
+    "alt": "Sendero empedrado del Camino Inca rodeado de vegetación nubosa"
+  },
+  {
+    "id": 4,
+    "nombre": "Pisac, Ollantaytambo y Chinchero (1 día)",
+    "categoria": "Valle Sagrado",
+    "duracion": "1 día",
+    "dificultad": "Baja",
+    "precio": 150,
+    "descripcion": "Recorrido cultural por los mercados artesanales, andenes agrícolas y fortalezas del Valle Sagrado de los Incas.",
+    "imagen": "img/gal-2-valle.webp",
+    "alt": "Andenes incas en el parque arqueológico de Pisac"
+  },
+  {
+    "id": 5,
+    "nombre": "Maras, Moray y salineras (medio día)",
+    "categoria": "Valle Sagrado",
+    "duracion": "Medio día",
+    "dificultad": "Baja",
+    "precio": 95,
+    "descripcion": "Visita a los andenes circulares de experimentación agrícola de Moray y más de tres mil pozas de sal artesanal.",
+    "imagen": "img/gal-3-moray.webp",
+    "alt": "Pozas escalonadas de las salineras de Maras brillando bajo el sol"
+  },
+  {
+    "id": 6,
+    "nombre": "Valle Sagrado 2 días",
+    "categoria": "Valle Sagrado",
+    "duracion": "2 días",
+    "dificultad": "Moderada",
+    "precio": 320,
+    "descripcion": "Exploración profunda del valle con noche en Urubamba, visita a pueblos vivos y talleres textiles tradicionales.",
+    "imagen": "img/tour-valle-2d.webp",
+    "alt": "Paisaje montañoso del Valle Sagrado junto al río Vilcanota"
+  },
+  {
+    "id": 7,
+    "nombre": "Montaña de colores (1 día)",
+    "categoria": "Trekking",
+    "duracion": "1 día",
+    "dificultad": "Alta",
+    "precio": 110,
+    "descripcion": "Caminata de alta montaña hacia Vinicunca a más de 5,000 m s. n. m. con desayuno y almuerzo incluidos.",
+    "imagen": "img/gal-4-vinicunca.webp",
+    "alt": "Formaciones minerales multicolores de la montaña Vinicunca"
+  },
+  {
+    "id": 8,
+    "nombre": "Laguna Humantay (1 día)",
+    "categoria": "Trekking",
+    "duracion": "1 día",
+    "dificultad": "Moderada",
+    "precio": 100,
+    "descripcion": "Ascenso guiado hasta las aguas turquesas al pie del nevado Salkantay en la cordillera de Vilcabamba.",
+    "imagen": "img/tour-salkantay.webp",
+    "alt": "Aguas turquesas de la laguna Humantay reflejando el nevado"
+  },
+  {
+    "id": 9,
+    "nombre": "Salkantay 4 días",
+    "categoria": "Trekking",
+    "duracion": "4 días",
+    "dificultad": "Alta",
+    "precio": 1350,
+    "descripcion": "Travesía de aventura cruzando pasos de montaña, ceja de selva y campamentos equipados hasta Machu Picchu.",
+    "imagen": "img/tour-salkantay.webp",
+    "alt": "Campamento de trekking frente al nevado Salkantay"
+  },
+  {
+    "id": 10,
+    "nombre": "City tour Cusco (medio día)",
+    "categoria": "Cusco y alrededores",
+    "duracion": "Medio día",
+    "dificultad": "Baja",
+    "precio": 60,
+    "descripcion": "Recorrido por Qorikancha, Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay ideal para aclimatarse.",
+    "imagen": "img/tour-city.webp",
+    "alt": "Muros megalíticos de la fortaleza de Sacsayhuamán en Cusco"
+  },
+  {
+    "id": 11,
+    "nombre": "Tour Sur del Cusco",
+    "categoria": "Cusco y alrededores",
+    "duracion": "Medio día",
+    "dificultad": "Baja",
+    "precio": 85,
+    "descripcion": "Visita al complejo hidráulico de Tipón, la ciudadela preinca de Pikillacta y la capilla de Andahuaylillas.",
+    "imagen": "img/tour-sur.webp",
+    "alt": "Canales de agua ceremoniales en el sitio arqueológico de Tipón"
+  },
+  {
+    "id": 12,
+    "nombre": "Rafting en Cusipata",
+    "categoria": "Cusco y alrededores",
+    "duracion": "1 día",
+    "dificultad": "Moderada",
+    "precio": 130,
+    "descripcion": "Descenso en balsas inflables por rápidos clase II y III en el río Vilcanota con equipo completo de seguridad.",
+    "imagen": "img/tour-rafting.webp",
+    "alt": "Balsa de rafting navegando por los rápidos del río Vilcanota"
+  }
+]

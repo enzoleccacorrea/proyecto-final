@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonios de Viajeros | Ñan Aventura Cusco</title>
+  <meta name="description" content="Experiencias de ejemplo de viajeros que recorrieron Machu Picchu y el Valle Sagrado con Ñan Aventura Cusco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 nav-flex">
+      <a href="index.html" class="flex items-center gap-3 font-bold text-lg text-andino">
+        <span class="w-10 h-10 rounded-full bg-andino text-white flex items-center justify-center font-extrabold">ÑA</span>
+        <span>Ñan Aventura Cusco</span>
+      </a>
+      <button id="btn-menu" type="button" class="md:hidden px-3 py-2 border rounded text-andino" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">☰ Menú</button>
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full md:flex md:w-auto md:items-center gap-5 mt-3 md:mt-0 text-sm font-semibold">
+        <a href="index.html" class="block py-1 hover:text-terracota">Inicio</a>
+        <a href="nosotros.html" class="block py-1 hover:text-terracota">Nosotros</a>
+        <a href="catalogo.html" class="block py-1 hover:text-terracota">Tours</a>
+        <a href="galeria.html" class="block py-1 hover:text-terracota">Galería</a>
+        <a href="testimonios.html" class="block py-1 text-terracota underline">Testimonios</a>
+        <a href="faq.html" class="block py-1 hover:text-terracota">FAQ</a>
+        <a href="contacto.html" class="block py-1 hover:text-terracota">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-10">
+    <h1 class="text-3xl font-extrabold mb-2">Experiencias de Nuestros Viajeros</h1>
+    <p class="text-sm text-stone-600 mb-6">Nota: Los siguientes comentarios son <strong>testimonios de ejemplo (ficticios)</strong> elaborados para fines académicos.</p>
+
+    <section aria-roledescription="carrusel" aria-label="Carrusel de testimonios de ejemplo" class="bg-white p-6 md:p-10 rounded-xl border border-stone-200 shadow-sm">
+      <div id="carrusel-contenido" aria-live="polite" class="min-h-[150px]">
+        <article class="slide-testimonio">
+          <span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-stone-200 mb-2">Testimonio de ejemplo (ficticio)</span>
+          <blockquote class="text-lg italic mb-3">«Comparé varias rutas desde Lima y el cotizador nos ayudó muchísimo a organizar nuestro viaje en familia con dos niños.»</blockquote>
+          <p class="font-bold text-andino">— Camila, 27 años (Lima) · Tour Valle Sagrado</p>
+        </article>
+
+        <article class="slide-testimonio hidden">
+          <span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-stone-200 mb-2">Testimonio de ejemplo (ficticio)</span>
+          <blockquote class="text-lg italic mb-3">«Hicimos el tour de 4 días en familia y los guías tuvieron mucha paciencia con el ritmo de los niños en cada caminata.»</blockquote>
+          <p class="font-bold text-andino">— Familia Rojas, 4 personas · Machu Picchu y Valle Sagrado</p>
+        </article>
+
+        <article class="slide-testimonio hidden">
+          <span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-stone-200 mb-2">Testimonio de ejemplo (ficticio)</span>
+          <blockquote class="text-lg italic mb-3">«Subir a la Laguna Humantay en un grupo pequeño marcó la diferencia. El guía nos dio consejos clave para la altura.»</blockquote>
+          <p class="font-bold text-andino">— Javier M. (Arequipa) · Laguna Humantay 1 día</p>
+        </article>
+
+        <article class="slide-testimonio hidden">
+          <span class="inline-block text-xs font-bold px-2 py-0.5 rounded bg-stone-200 mb-2">Testimonio de ejemplo (ficticio)</span>
+          <blockquote class="text-lg italic mb-3">«Excelente organización en el Camino Corto a Machu Picchu, puntualidad en los trenes y explicaciones muy claras.»</blockquote>
+          <p class="font-bold text-andino">— Sofía P. (Bogotá) · Camino corto con guía</p>
+        </article>
+      </div>
+
+      <div class="flex items-center justify-between mt-6 pt-4 border-t border-stone-100">
+        <button id="btn-prev-slide" type="button" class="px-4 py-2 border rounded-lg font-bold text-andino hover:bg-stone-100">← Anterior</button>
+        <span id="indicador-slide" class="text-sm font-semibold">1 de 4</span>
+        <button id="btn-next-slide" type="button" class="px-4 py-2 bg-andino text-white rounded-lg font-bold hover:opacity-90">Siguiente →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-andino text-white py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 footer-flex text-sm">
+      <p>Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos</p>
+      <p>Testimonios rotulados como ficticios</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

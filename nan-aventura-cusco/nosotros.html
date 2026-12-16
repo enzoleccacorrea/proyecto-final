@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros y Guías Locales | Ñan Aventura Cusco</title>
+  <meta name="description" content="Conoce la historia de Ñan Aventura Cusco desde 2015, nuestros guías locales y nuestro compromiso con el turismo responsable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 nav-flex">
+      <a href="index.html" class="flex items-center gap-3 font-bold text-lg text-andino">
+        <span class="w-10 h-10 rounded-full bg-andino text-white flex items-center justify-center font-extrabold">ÑA</span>
+        <span>Ñan Aventura Cusco</span>
+      </a>
+      <button id="btn-menu" type="button" class="md:hidden px-3 py-2 border rounded text-andino" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">☰ Menú</button>
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full md:flex md:w-auto md:items-center gap-5 mt-3 md:mt-0 text-sm font-semibold">
+        <a href="index.html" class="block py-1 hover:text-terracota">Inicio</a>
+        <a href="nosotros.html" class="block py-1 text-terracota underline">Nosotros</a>
+        <a href="catalogo.html" class="block py-1 hover:text-terracota">Tours</a>
+        <a href="galeria.html" class="block py-1 hover:text-terracota">Galería</a>
+        <a href="testimonios.html" class="block py-1 hover:text-terracota">Testimonios</a>
+        <a href="faq.html" class="block py-1 hover:text-terracota">FAQ</a>
+        <a href="contacto.html" class="block py-1 hover:text-terracota">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-10">
+    <section>
+      <h1 class="text-3xl font-extrabold mb-3">Nuestra Historia y Compromiso</h1>
+      <p class="text-stone-700 max-w-3xl">
+        Fundada en 2015 en el Cercado del Cusco, <strong>Ñan Aventura Cusco</strong> nació con la misión de conectar a viajeros nacionales y extranjeros con la riqueza cultural y natural de los Andes mediante grupos pequeños y un trato justo a las comunidades anfitrionas.
+      </p>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-6">
+      <article class="bg-white p-6 rounded-xl border border-stone-200">
+        <h2 class="text-xl font-bold text-andino mb-2">Guías locales especializados</h2>
+        <p class="text-sm">Nuestro equipo está formado por guías oficiales nacidos en Cusco y el Valle Sagrado, capacitados en primeros auxilios en montaña, interpretación patrimonial e idiomas español e inglés.</p>
+      </article>
+      <article class="bg-white p-6 rounded-xl border border-stone-200">
+        <h2 class="text-xl font-bold text-andino mb-2">Turismo responsable con comunidades</h2>
+        <p class="text-sm">Trabajamos directamente con asociaciones de arrieros, tejedoras de Chinchero y comedores rurales para asegurar que los ingresos permanezcan en las familias locales y respeten los senderos naturales.</p>
+      </article>
+    </section>
+
+    <!-- Sección de créditos exigida en la sección 3 (Reglas de contenido e imágenes) -->
+    <section class="bg-white p-6 rounded-xl border border-stone-200">
+      <h2 class="text-lg font-bold mb-2">Créditos de fotografías y transparencia académica</h2>
+      <p class="text-xs text-stone-600">
+        Ñan Aventura Cusco es una empresa ficticia creada para el curso Desarrollo Web I. Todas las fotografías utilizadas en este sitio son ilustraciones de referencia obtenidas de bancos de imágenes con licencia libre (Unsplash / Pexels) y citadas en el informe técnico del proyecto.
+      </p>
+    </section>
+  </main>
+
+  <footer class="bg-andino text-white py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 footer-flex text-sm">
+      <p>Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos</p>
+      <p>«Caminos que se sienten»</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

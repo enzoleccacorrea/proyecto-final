@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ñan Aventura Cusco | Tours a Machu Picchu y Valle Sagrado</title>
+  <meta name="description" content="Tours en grupos pequeños a Machu Picchu, Valle Sagrado, Vinicunca y Humantay. Filtra, cotiza y reserva desde Cusco.">
+  <meta name="keywords" content="tours Cusco, Machu Picchu, Valle Sagrado, Vinicunca, trekking">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 nav-flex">
+      <a href="index.html" class="flex items-center gap-3 font-bold text-lg text-andino">
+        <span class="w-10 h-10 rounded-full bg-andino text-white flex items-center justify-center font-extrabold">ÑA</span>
+        <span>Ñan Aventura Cusco</span>
+      </a>
+
+      <button id="btn-menu" type="button" class="md:hidden px-3 py-2 border rounded text-andino" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+        ☰ Menú
+      </button>
+
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full md:flex md:w-auto md:items-center gap-5 mt-3 md:mt-0 text-sm font-semibold">
+        <a href="index.html" class="block py-1 text-terracota underline">Inicio</a>
+        <a href="nosotros.html" class="block py-1 hover:text-terracota">Nosotros</a>
+        <a href="catalogo.html" class="block py-1 hover:text-terracota">Tours</a>
+        <a href="galeria.html" class="block py-1 hover:text-terracota">Galería</a>
+        <a href="testimonios.html" class="block py-1 hover:text-terracota">Testimonios</a>
+        <a href="faq.html" class="block py-1 hover:text-terracota">FAQ</a>
+        <a href="contacto.html" class="block py-1 hover:text-terracota">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero inspirado en la maqueta -->
+    <section class="bg-andino text-white relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold mb-4" style="background-color: #E2A93B; color: #25302B;">
+            Caminos que se sienten
+          </span>
+          <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-4">
+            Conoce Cusco con guías locales
+          </h1>
+          <p class="text-stone-100 text-base md:text-lg mb-6">
+            Tours a Machu Picchu, Valle Sagrado y rutas de trekking en grupos pequeños, con atención personalizada desde Cusco.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="catalogo.html" class="bg-white text-andino font-bold px-6 py-3 rounded-lg shadow hover:bg-stone-100">
+              Ver tours
+            </a>
+            <a href="contacto.html" class="btn-reserva">
+              Cotizar mi viaje
+            </a>
+          </div>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-lg border-4" style="border-color: #E2A93B;">
+          <img src="img/gal-1-machupicchu.webp" alt="Vista panorámica de Machu Picchu y montañas andinas en Cusco" class="w-full h-72 md:h-80 object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- Nuestras 4 categorías con fotografías reales -->
+    <section class="max-w-6xl mx-auto px-4 py-12" aria-labelledby="titulo-categorias">
+      <h2 id="titulo-categorias" class="text-2xl md:text-3xl font-bold mb-6">Nuestras categorías</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="card-flex shadow-sm">
+          <img src="img/gal-1-machupicchu.webp" alt="Ciudadela de Machu Picchu" class="w-full h-32 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Machu Picchu</h3>
+            <p class="text-sm text-stone-600">Tren panorámico, 2 días y Camino Inca corto.</p>
+          </div>
+        </article>
+        <article class="card-flex shadow-sm">
+          <img src="img/gal-2-valle.webp" alt="Andenes del Valle Sagrado" class="w-full h-32 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Valle Sagrado</h3>
+            <p class="text-sm text-stone-600">Pisac, Ollantaytambo, Chinchero, Maras y Moray.</p>
+          </div>
+        </article>
+        <article class="card-flex shadow-sm">
+          <img src="img/gal-4-vinicunca.webp" alt="Montaña de colores Vinicunca" class="w-full h-32 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Trekking</h3>
+            <p class="text-sm text-stone-600">Vinicunca, Laguna Humantay y ruta Salkantay.</p>
+          </div>
+        </article>
+        <article class="card-flex shadow-sm">
+          <img src="img/gal-6-plaza.webp" alt="Plaza de Armas del Cusco" class="w-full h-32 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg">Cusco y alrededores</h3>
+            <p class="text-sm text-stone-600">City Tour, Valle Sur y aventura en Cusipata.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 pb-14">
+      <div class="bg-white rounded-xl p-6 md:p-8 border border-stone-200">
+        <h2 class="text-2xl font-bold mb-4">¿Por qué viajar con Ñan Aventura Cusco?</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div>
+            <h3 class="font-bold text-andino text-lg mb-1">Grupos pequeños</h3>
+            <p class="text-sm">Salidas de máximo 12 viajeros para brindar acompañamiento cercano y ritmo cómodo.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-andino text-lg mb-1">Guías locales certificados</h3>
+            <p class="text-sm">Profesionales cusqueños bilingües apasionados por la historia viva de los Andes.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-andino text-lg mb-1">Tarifas transparentes</h3>
+            <p class="text-sm">Cotiza al instante según adultos y niños (tarifa especial del 70% de 5 a 11 años).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-andino text-white py-6 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 footer-flex text-sm">
+      <p>Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos</p>
+      <p><a href="contacto.html" class="underline">Solicitar cotización</a> · <a href="nosotros.html" class="underline">Créditos de imágenes</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
