@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const tourSelect = document.getElementById('tour');
   const adultosInput = document.getElementById('adultos');
   const ninosInput = document.getElementById('ninos');
-  const vistaPrevia = document.getElementById('vista-previa-cotizacion');
 
   const hoyISO = new Date().toISOString().split('T')[0];
   fechaInput.min = hoyISO;
@@ -22,12 +21,18 @@ document.addEventListener('DOMContentLoaded', () => {
   let preciosPorTour = {};
 
   function actualizarVistaPrevia() {
-    if (!vistaPrevia) return;
+    const elDetalle = document.getElementById('previa-detalle');
+    const elTotal = document.getElementById('previa-total');
+    const elUnitario = document.getElementById('previa-unitario');
+    if (!elDetalle || !elTotal || !elUnitario) return;
+
     const tourSeleccionado = tourSelect.value;
     const precio = preciosPorTour[tourSeleccionado];
 
     if (!tourSeleccionado || !precio) {
-      vistaPrevia.textContent = 'Selecciona un tour para ver el costo estimado (niños de 5 a 11 años pagan el 70%).';
+      elDetalle.textContent = 'Selecciona un tour para calcular (niños de 5 a 11 años pagan el 70%).';
+      elTotal.textContent = 'S/ 0.00';
+      elUnitario.textContent = 'Tarifa por adulto: —';
       return;
     }
 
@@ -35,7 +40,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const ninos = Number.parseInt(ninosInput.value, 10) || 0;
     const total = calcularTotalContacto(precio, adultos, ninos);
 
-    vistaPrevia.textContent = `Cotización referencial: S/ ${precio.toFixed(2)} por adulto · Total estimado (${adultos} ad., ${ninos} niños): S/ ${total.toFixed(2)}`;
+    elDetalle.textContent = `${tourSeleccionado} · ${adultos} adulto(s) y ${ninos} niño(s)`;
+    elTotal.textContent = `S/ ${total.toFixed(2)}`;
+    elUnitario.textContent = `S/ ${precio.toFixed(2)} por adulto · Niños 70%`;
   }
 
   fetch('data/productos.json')
@@ -130,4 +137,4 @@ document.addEventListener('DOMContentLoaded', () => {
       actualizarVistaPrevia();
     }
   });
-});
+}); 
